@@ -1,0 +1,4 @@
+{
+  "strategy": "round-robin",
+  "port": 4000
+}
