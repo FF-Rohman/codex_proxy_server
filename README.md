@@ -26,7 +26,7 @@ Codex CLI ──► Codex Proxy (localhost:4000) ──► OpenAI API
 ### 1. Install
 
 ```bash
-git clone <your-repo-url> codex-proxy
+git clone https://github.com/FF-Rohman/codex_proxy_server.git
 cd codex-proxy
 npm install
 ```
